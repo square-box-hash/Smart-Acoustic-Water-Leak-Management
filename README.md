@@ -1,13 +1,14 @@
-# Acoustic Pipe-Leak Detection (NCSC 2026–27, Water sub-theme)
+# Acoustic Pipe-Leak Detection (RSBVP 2026–27, Water Conservation and Management sub-theme)
 
 A signal-processing and machine-learning investigation into detecting water-pipe
 leaks from accelerometer vibration signals, using the public **Aghashahi, Sela &
 Banks (2023)** benchmarking dataset, with a focus on honest validation and a
 separate analysis of joint-type (gasket) leaks.
 
-This project was developed for the **National Children's Science Congress
-(NCSC) 2026–27**, registered title *"Smart Acoustic Water Leakage Management,"*
-Water sub-theme, Senior category.
+This project was developed for the **Rajya Stariya Bal Vaigyanik Pradarshani
+(RSBVP) 2026–27**, under the theme *"STEM for Vikasit and Atmanirbhar Bharat"*
+and the Water Conservation and Management sub-theme, registered title *"Smart
+Acoustic Water Leakage Management,"* Senior category.
 
 ## Motivation
 
